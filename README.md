@@ -21,18 +21,6 @@ Este repositório tem como objetivo:
 
 *(Novos projetos serão adicionados a esta tabela conforme forem concluídos.)*
 
-## Estrutura do repositório
-
-Cada projeto fica em sua própria pasta, contendo:
-
-```
-/
-├── README.md                         ← este arquivo (visão geral do repositório)
-└── Nome do Projeto/
-    ├── README.md                     ← documentação detalhada do projeto
-    ├── wordlists/ (ou scripts/)      ← arquivos de apoio utilizados nos testes
-    └── images/                       ← capturas de tela do experimento
-```
 
 ## Tecnologias e ferramentas exploradas
 
