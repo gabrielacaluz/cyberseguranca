@@ -126,7 +126,7 @@ smbclient -L //192.168.56.20/ -N
 medusa -h 192.168.56.20 -U usuarios_enumerados.txt -p "123456" -M smbnt
 ```
 
-**Diferença do password spraying para o brute force tradicional:** em vez de testar muitas senhas contra um único usuário (o que pode causar bloqueio de conta), testa-se **uma senha comum** contra **muitos usuários** — técnica usada por atacantes reais justamente para evitar mecanismos de lockout.
+**Diferença do password spraying para o brute force tradicional:** em vez de testar muitas senhas contra um único usuário (o que pode causar bloqueio de conta), testa-se **uma senha comum** contra **muitos usuários** técnica usada por atacantes reais justamente para evitar mecanismos de lockout.
 
 ## Validação dos acessos
 
@@ -155,33 +155,18 @@ Para cada cenário, o sucesso do ataque foi validado por login manual com as cre
 | Falta de monitoramento | Monitoramento de logs e alertas para múltiplas tentativas de login falhas (SIEM, fail2ban, auditd) |
 | Exposição desnecessária de serviços | Hardening do servidor, firewall restringindo portas (21, 139, 445) apenas a hosts autorizados |
 
-## Estrutura do repositório
-
-```
-.
-├── README.md
-├── wordlists/
-│   ├── usuarios.txt
-│   └── senhas.txt
-└── images/
-    ├── nmap-scan.png
-    ├── medusa-ftp.png
-    ├── medusa-dvwa.png
-    └── medusa-smb.png
-```
-
 ## Ferramentas utilizadas
 
 - **Kali Linux** — distribuição para testes de segurança ofensiva
 - **Metasploitable2** — ambiente intencionalmente vulnerável
-- **DVWA (Damn Vulnerable Web Application)** — aplicação web vulnerável para testes
+- **DVWA (Damn Vulnerable Web Application)** aplicação web vulnerável para testes
 - **Medusa** — ferramenta de força bruta paralela
 - **Nmap** — varredura de portas e serviços
-- **enum4linux / smbclient** — enumeração de usuários e compartilhamentos SMB
+- **enum4linux / smbclient** enumeração de usuários e compartilhamentos SMB
 
 ## Aprendizados
 
-Este laboratório demonstrou, na prática, como credenciais fracas e a ausência de controles básicos (rate limiting, MFA, lockout) tornam serviços expostos vulneráveis a ataques de força bruta e password spraying. Também evidenciou a importância da enumeração como etapa prévia de reconhecimento em um ataque real, reforçando que a defesa em profundidade (defense in depth) — combinando políticas de senha, monitoramento e segmentação de rede — é essencial para mitigar esse tipo de ameaça.
+Este laboratório demonstrou, na prática, como credenciais fracas e a ausência de controles básicos (rate limiting, MFA, lockout) tornam serviços expostos vulneráveis a ataques de força bruta e password spraying. Também evidenciou a importância da enumeração como etapa prévia de reconhecimento em um ataque real, reforçando que a defesa em profundidade (defense in depth) combinando políticas de senha, monitoramento e segmentação de rede é essencial para mitigar esse tipo de ameaça.
 
 ## Referências
 
