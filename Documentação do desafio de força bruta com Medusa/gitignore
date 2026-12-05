@@ -1,0 +1,6 @@
+# Arquivos de ambiente/IDE
+.vscode/
+*.log
+
+# Capturas de tela temporárias não organizadas
+images/raw/

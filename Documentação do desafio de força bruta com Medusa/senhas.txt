@@ -1,0 +1,6 @@
+msfadmin
+admin
+password
+123456
+letmein
+admin123
